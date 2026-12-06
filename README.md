@@ -44,3 +44,5 @@ We consider it good practice to link to an issue explaining why you need to igno
 
 * [this project on the Docker Hub](https://hub.docker.com/r/dcycle/js-lint/).
 * [this project on GitHub](https://github.com/dcycle/docker-js-lint).
+
+This is a random string to trigger rebuilding: D3719779-9F3C-4850-AE35-FC67E39B4C5B
